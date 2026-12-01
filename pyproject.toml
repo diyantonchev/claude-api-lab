@@ -1,0 +1,11 @@
+[project]
+name = "claude-api-lab"
+version = "0.1.0"
+description = "Notebooks following the Anthropic Academy course Building with Claude"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "anthropic<1",
+    "ipykernel>=7.4.0",
+    "python-dotenv>=1.2.4",
+]
