@@ -8,7 +8,7 @@ def add_assistant_message(messages, text):
     messages.append(assistant_message)
 
 
-def chat(client, messages, model, system=None, temperature=0.0):
+def chat(client, messages, model, system=None, temperature=0.5):
     params = {
         "model": model,
         "max_tokens": 1000,
