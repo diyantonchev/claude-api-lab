@@ -1,3 +1,12 @@
+from anthropic import Anthropic
+from dotenv import load_dotenv
+
+load_dotenv()
+
+client = Anthropic()
+MODEL = "claude-haiku-4-5"
+
+
 def add_user_message(messages, text):
     user_message = {"role": "user", "content": text}
     messages.append(user_message)
@@ -8,9 +17,9 @@ def add_assistant_message(messages, text):
     messages.append(assistant_message)
 
 
-def chat(client, messages, model, **kwargs):
+def chat(messages, **kwargs):
     params = {
-        "model": model,
+        "model": MODEL,
         "max_tokens": 1000,
         "messages": messages,
         **kwargs,
