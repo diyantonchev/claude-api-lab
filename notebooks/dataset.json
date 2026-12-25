@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Write a Python function that takes an AWS S3 bucket name and returns True if it follows AWS naming conventions (lowercase, 3-63 characters, starts with letter or number, only contains letters, numbers, hyphens, and periods)",
+    "format": "python"
+  },
+  {
+    "task": "Create a JSON object representing an AWS IAM policy that allows a user to list objects in a specific S3 bucket named 'my-data-bucket' and get object versions",
+    "format": "json"
+  },
+  {
+    "task": "Write a regex pattern that matches valid AWS EC2 instance IDs (format: i- followed by 17 hexadecimal characters)",
+    "format": "regex"
+  }
+]
